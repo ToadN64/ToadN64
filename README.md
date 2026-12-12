@@ -1,4 +1,4 @@
-## Olá sou ToadN64 👋
+## Olá sou Henrique Azevedo 👋
 
 - Profissão 💼: Estudante 📘
 <h3>Perfis de contacto</h3>
@@ -23,6 +23,7 @@
         <img align="center" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
   
 </div>
-        <img align="center" alt="Toad" src="https://media.tenor.com/3qaFDDZg-3MAAAAM/toad-dancing.gif"/>
+      <!--!  <img align="center" alt="Toad" src="https://media.tenor.com/3qaFDDZg-3MAAAAM/toad-dancing.gif"/>--!> 
+
 
 <!--![Snake animation](https://github.com/ToadN64/ToadN64/blob/output/github-contribution-grid-snake.svg)--!> 
