@@ -19,11 +19,11 @@
 
 ### 🚀 Projetos em Destaque
 
-**Modera — Ecossistema Digital de Gestão Familiar**
+**Modera - Ecossistema Digital de Gestão Familiar**
 - **Mobile:** Backend e arquitetura do MVP em **Flutter, Dart e Firebase** (Authentication, Cloud Firestore em tempo real e *Security Rules*).
 - **Web & UX:** Plataforma full-stack em **JavaScript, Node.js (Express)** com painel CRUD, algoritmo de curadoria ponderada e testes de usabilidade em **Figma**.
 
-**MultiHospital — Gestão de Saúde Multiplataforma** *(PAP — 19/20)*
+**MultiHospital - Gestão de Saúde Multiplataforma** *(PAP - 19/20)*
 - Aplicação Web/Android/iOS em **Flutter, Dart, Firebase e Google Maps API**, com 4 perfis de utilizador, gestão de consultas e localização de unidades de saúde (evolução de protótipo desktop em **C# / Windows Forms e SQL**).
 - 🎥 [Ver apresentação do projeto](https://www.youtube.com/live/XJAj7f68tRE?si=n_Es3m0OmjRC5s42&t=6197)
 
